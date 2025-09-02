@@ -1,0 +1,20 @@
+import pygame
+#inicia o modo do pygame
+pygame.init()
+
+WIDTH,HEIGHT = 800,600
+# definição o tamanho da janela
+screen = pygame,displaydet_mode((WIDTH,HEIGHT))
+pygame.display.set_caption("Meu joguinho")
+  #loopprincipal dp jogo
+
+ rummimg = true 
+
+wilw running:
+  for event in pygame.event.get():
+   if event.type == pygame.QUIT:
+     running = false 
+
+  pygame.display.flip()
+
+pygame.quit()
